@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-09-22T10:23:35.640904+05:30 by 
+-->
+
+<Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/Configuration.xsd">
+
+    <input>
+        <node-files value="C:\Fleet-Orchestrator\sumo\small node network.nod.xml"/>
+        <edge-files value="C:\Fleet-Orchestrator\sumo\small node network.edg.xml"/>
+        <connection-files value="C:\Fleet-Orchestrator\sumo\small node network.con.xml"/>
+        <tllogic-files value="C:\Fleet-Orchestrator\sumo\small node network.tll.xml"/>
+    </input>
+
+</Configuration>

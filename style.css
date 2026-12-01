@@ -1,0 +1,221 @@
+
+:root {
+    --bg: #08111f;
+    --panel: rgba(15, 23, 42, 0.9);
+    --panel-alt: #101a2d;
+    --card: #122235;
+    --card-2: #1b2d43;
+    --line: rgba(148, 163, 184, 0.22);
+    --text: #e5eefb;
+    --muted: #9db0c9;
+    --green: #22c55e;
+    --red: #ef4444;
+    --amber: #f59e0b;
+    --blue: #60a5fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background:
+        radial-gradient(circle at top, rgba(96, 165, 250, 0.15), transparent 30%),
+        linear-gradient(180deg, var(--bg), #0b1422 100%);
+    color: var(--text);
+    padding: 24px;
+}
+
+header {
+    max-width: 1300px;
+    margin: 0 auto 20px;
+    background: rgba(15, 23, 42, 0.72);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 24px 28px;
+    backdrop-filter: blur(12px);
+}
+
+header h1 {
+    font-size: clamp(2rem, 3vw, 3rem);
+    margin-bottom: 6px;
+    letter-spacing: 0.04em;
+}
+
+header p {
+    color: var(--muted);
+    font-size: 0.98rem;
+}
+
+.stats {
+    max-width: 1300px;
+    margin: 0 auto 24px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(200px, 1fr));
+    gap: 18px;
+}
+
+.stats > div {
+    background: linear-gradient(180deg, var(--card), var(--card-2));
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.16);
+}
+
+.stats h3 {
+    color: var(--muted);
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 12px;
+}
+
+.stats p {
+    font-size: clamp(1.2rem, 2vw, 2rem);
+    font-weight: 700;
+    color: var(--text);
+}
+
+#status {
+    color: var(--green);
+}
+
+#incidentStatus {
+    color: var(--green);
+    font-weight: bold;
+}
+
+.incident-panel {
+    background: linear-gradient(180deg, rgba(31, 41, 55, 1), rgba(17, 24, 39, 1));
+    border: 1px solid rgba(239, 68, 68, 0.35);
+    border-left: 6px solid var(--red);
+    padding: 18px 20px;
+    border-radius: 18px;
+}
+
+.incident-panel h2 {
+    color: #fecaca;
+    margin-bottom: 12px;
+    font-size: 1.05rem;
+}
+
+.incident-panel p {
+    margin: 8px 0;
+    font-size: 0.96rem;
+    color: var(--text);
+}
+
+.incident-panel strong {
+    color: var(--muted);
+}
+
+.traffic-stats {
+    max-width: 1300px;
+    margin: 0 auto 24px;
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.92), rgba(17, 24, 39, 0.95));
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px 22px;
+}
+
+.traffic-stats h2 {
+    margin-bottom: 14px;
+    color: #dfe8f7;
+    font-size: 1.2rem;
+}
+
+.traffic-stats p {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+    color: var(--muted);
+    font-size: 1rem;
+}
+
+.traffic-stats p:last-child {
+    border-bottom: none;
+}
+
+.traffic-stats strong {
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.traffic-stats span {
+    color: var(--text);
+    font-weight: 700;
+}
+
+.control-panel {
+    max-width: 1300px;
+    margin: 0 auto 24px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+#accidentButton {
+    border: none;
+    background: linear-gradient(135deg, #ef4444, #b91c1c);
+    color: white;
+    font-size: 0.98rem;
+    font-weight: 700;
+    padding: 12px 20px;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 12px 20px rgba(239, 68, 68, 0.3);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#accidentButton:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 24px rgba(239, 68, 68, 0.38);
+}
+
+main {
+    max-width: 1300px;
+    margin: 0 auto;
+    background: linear-gradient(180deg, rgba(15, 23, 42, 0.92), rgba(17, 24, 39, 0.95));
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    padding: 20px;
+}
+
+main h2 {
+    margin-bottom: 14px;
+    color: var(--text);
+}
+
+canvas {
+    width: 100%;
+    height: 560px;
+    display: block;
+    border-radius: 14px;
+    border: 1px solid rgba(148, 163, 184, 0.18);
+    background: linear-gradient(180deg, #0d1728, #121f2c);
+}
+
+@media (max-width: 980px) {
+    .stats {
+        grid-template-columns: repeat(2, minmax(180px, 1fr));
+    }
+}
+
+@media (max-width: 640px) {
+    body {
+        padding: 16px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    canvas {
+        height: 420px;
+    }
+}

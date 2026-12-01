@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+
+    <!-- Emergency Vehicle Type -->
+    <vType
+        id="emergency"
+        vClass="emergency"
+        accel="3.0"
+        decel="5.0"
+        maxSpeed="25"
+        sigma="0.2"
+        color="1,0,0"/>
+
+    <!-- Emergency Ambulance -->
+    <vehicle id="AMB001" type="emergency" depart="80">
+        <route edges="169 171 172 -33 37 126"/>
+    </vehicle>
+
+    <!-- Normal Traffic Vehicles -->
+
+    <vehicle id="0" depart="0.00">
+        <route edges="167 -106 84 -110"/>
+    </vehicle>
+
+    <vehicle id="1" depart="2.00">
+        <route edges="-178 -126 -37 -19"/>
+    </vehicle>
+
+    <vehicle id="2" depart="4.00">
+        <route edges="172 -52 51 170"/>
+    </vehicle>
+
+    <vehicle id="3" depart="6.00">
+        <route edges="51 169 171 -167"/>
+    </vehicle>
+
+    <vehicle id="4" depart="8.00">
+        <route edges="-49 33 -52 84 -110"/>
+    </vehicle>
+
+    <vehicle id="5" depart="10.00">
+        <route edges="-170 170 -110 110"/>
+    </vehicle>
+
+    <vehicle id="6" depart="12.00">
+        <route edges="-11 3 13 -178"/>
+    </vehicle>
+
+    <vehicle id="7" depart="14.00">
+        <route edges="169 171 172 -33 37 126"/>
+    </vehicle>
+
+    <vehicle id="8" depart="16.00">
+        <route edges="-170 -51 52 -33 37 166"/>
+    </vehicle>
+
+    <vehicle id="9" depart="18.00">
+        <route edges="3 13 -17 25 106 -106"/>
+    </vehicle>
+
+    <vehicle id="10" depart="20.00">
+        <route edges="3 13 -17 25 54 171"/>
+    </vehicle>
+
+    <vehicle id="11" depart="22.00">
+        <route edges="-25 25 84 -170"/>
+    </vehicle>
+
+    <vehicle id="12" depart="24.00">
+        <route edges="7 110 -170 -51"/>
+    </vehicle>
+
+    <vehicle id="13" depart="26.00">
+        <route edges="-126 -37 33 -172 -167"/>
+    </vehicle>
+
+    <vehicle id="14" depart="28.00">
+        <route edges="37 166"/>
+    </vehicle>
+
+    <vehicle id="15" depart="30.00">
+        <route edges="3 13 -178 -126 126 178"/>
+    </vehicle>
+
+    <vehicle id="16" depart="32.00">
+        <route edges="-9 9 25 84"/>
+    </vehicle>
+
+    <vehicle id="17" depart="34.00">
+        <route edges="-33 37 126 178 -13 13"/>
+    </vehicle>
+
+    <vehicle id="18" depart="36.00">
+        <route edges="33 -33 49 167"/>
+    </vehicle>
+
+    <vehicle id="19" depart="38.00">
+        <route edges="37 126 178 -13 15"/>
+    </vehicle>
+
+    <vehicle id="20" depart="40.00">
+        <route edges="170 -84 -25 17 -178 -126"/>
+    </vehicle>
+
+    <vehicle id="21" depart="42.00">
+        <route edges="-170 -51 52 -33"/>
+    </vehicle>
+
+    <vehicle id="22" depart="44.00">
+        <route edges="-126 -37 -19"/>
+    </vehicle>
+
+    <vehicle id="23" depart="46.00">
+        <route edges="-13 13 -17 25 52 -33"/>
+    </vehicle>
+
+    <vehicle id="24" depart="48.00">
+        <route edges="167 172 -52"/>
+    </vehicle>
+
+    <vehicle id="25" depart="50.00">
+        <route edges="-3 9 17 -178"/>
+    </vehicle>
+
+    <vehicle id="26" depart="52.00">
+        <route edges="-172 -106 54"/>
+    </vehicle>
+
+    <vehicle id="27" depart="54.00">
+        <route edges="169 171 172 -33 49 167"/>
+    </vehicle>
+
+    <vehicle id="28" depart="56.00">
+        <route edges="-167 -49 37 126 178"/>
+    </vehicle>
+
+    <vehicle id="29" depart="58.00">
+        <route edges="-167 -49 33 -172 -171 -54"/>
+    </vehicle>
+
+    <vehicle id="30" depart="60.00">
+        <route edges="9 25 51 169"/>
+    </vehicle>
+
+    <vehicle id="31" depart="62.00">
+        <route edges="106 -171 -169 170"/>
+    </vehicle>
+
+    <vehicle id="32" depart="64.00">
+        <route edges="33 -52 84 -110 202"/>
+    </vehicle>
+
+    <vehicle id="33" depart="66.00">
+        <route edges="-170 170 -110"/>
+    </vehicle>
+
+    <vehicle id="34" depart="68.00">
+        <route edges="-202 -7 3 -3"/>
+    </vehicle>
+
+    <vehicle id="35" depart="70.00">
+        <route edges="-17 -9 7"/>
+    </vehicle>
+
+    <vehicle id="36" depart="72.00">
+        <route edges="49 167 -167 -49"/>
+    </vehicle>
+
+    <vehicle id="37" depart="74.00">
+        <route edges="169 -54 84 -110 -7"/>
+    </vehicle>
+
+    <vehicle id="38" depart="76.00">
+        <route edges="52 -52 106"/>
+    </vehicle>
+
+    <vehicle id="39" depart="78.00">
+        <route edges="-172 -106 -25"/>
+    </vehicle>
+
+    <vehicle id="40" depart="80.00">
+        <route edges="106 -106 -25 17 -13 -3"/>
+    </vehicle>
+
+    <vehicle id="41" depart="82.00">
+        <route edges="110 -84 51"/>
+    </vehicle>
+
+    <vehicle id="42" depart="84.00">
+        <route edges="-37 -19"/>
+    </vehicle>
+
+    <vehicle id="43" depart="86.00">
+        <route edges="9 -9 7 110"/>
+    </vehicle>
+
+    <vehicle id="44" depart="88.00">
+        <route edges="-126"/>
+    </vehicle>
+
+    <vehicle id="45" depart="90.00">
+        <route edges="-13 13 -178 -126 -37 49 167"/>
+    </vehicle>
+
+    <vehicle id="46" depart="92.00">
+        <route edges="25 84 -84"/>
+    </vehicle>
+
+    <vehicle id="47" depart="94.00">
+        <route edges="-114 -37 33 -172 -171 -54"/>
+    </vehicle>
+
+    <vehicle id="48" depart="96.00">
+        <route edges="9 19 37 114"/>
+    </vehicle>
+
+    <vehicle id="49" depart="98.00">
+        <route edges="84 -170 -51 52 -33 37"/>
+    </vehicle>
+
+</routes>

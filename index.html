@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fleet Orchestrator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Fleet Orchestrator</h1>
+        <p>Live Network Coordination Dashboard</p>
+    </header>
+
+    <section class="stats">
+        <div>
+            <h3>Simulation Step</h3>
+            <p id="step">0</p>
+        </div>
+
+        <div>
+            <h3>Active Vehicles</h3>
+            <p id="vehicleCount">0</p>
+        </div>
+
+        <div>
+            <h3>Status</h3>
+            <p id="status">Connecting...</p>
+        </div>
+
+        <div class="incident-panel">
+            <h2>🚨 Incident Information</h2>
+
+            <p>
+                <strong>Status:</strong>
+                <span id="incidentStatus">No Incident</span>
+            </p>
+
+            <p>
+                <strong>Vehicle ID:</strong>
+                <span id="incidentVehicle">-</span>
+            </p>
+
+            <p>
+                <strong>Road:</strong>
+                <span id="incidentRoad">-</span>
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                <span id="incidentLocation">-</span>
+            </p>
+
+            <p>
+                <strong>Speed:</strong>
+                <span id="incidentSpeed">-</span>
+            </p>
+        </div>
+    </section>
+
+    <div class="traffic-stats">
+        <h2>📊 Traffic Statistics</h2>
+
+        <p>
+            <strong>Total Vehicles:</strong>
+            <span id="totalVehicles">0</span>
+        </p>
+
+        <p>
+            <strong>Stopped Vehicles:</strong>
+            <span id="stoppedVehicles">0</span>
+        </p>
+
+        <p>
+            <strong>Average Speed:</strong>
+            <span id="averageSpeed">0 m/s</span>
+        </p>
+
+        <p>
+            <strong>Congestion:</strong>
+            <span id="congestionLevel">Normal</span>
+        </p>
+
+    </div>
+
+    <main>
+        <h2>Live Traffic Map</h2>
+        <canvas id="map" width="900" height="550"></canvas>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
